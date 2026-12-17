@@ -9,7 +9,14 @@ An alarm clock in Java with a console version and a Swing window version. You en
 - Plays `alarm.wav` in a loop at the alarm time until you press ENTER (console) or click Stop Alarm (window).
 - The window has separate hour, minute and second fields, an alarm status line and a message log with timestamps.
 
-## Built with
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/java.svg" width="36" height="36" alt=""><br>Java</td>
+    <td align="center"><img src="docs/icons/apachenetbeanside.svg" width="36" height="36" alt=""><br>NetBeans</td>
+  </tr>
+</table>
 
 - Java, with Swing for the window
 - Java Sound API for the alarm sound
